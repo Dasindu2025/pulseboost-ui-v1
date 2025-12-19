@@ -1,0 +1,1 @@
+{"timestamp": "2025-12-19T19:36:51.489047", "data": {"decision": {"profile": "gaming", "actions": ["prioritize_foreground_app"], "reason": ["Gaming profile active"]}, "execution": {"prioritize_foreground_app": [{"info": "Foreground prioritization scheduled"}]}}}
